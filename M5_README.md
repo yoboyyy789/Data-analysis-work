@@ -28,7 +28,7 @@ M5_Olympics.ipynb --The complete Python analysis
 
 datasets/olympics.csv --The historical Olympic medalist dataset
 
-README.md --This project overview
+M5_README.md --This project overview
 
 ----—--------------
 
