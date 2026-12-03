@@ -17,7 +17,7 @@ Each project has its own folder with a README, the analysis notebook, and the da
 | Project | Description | Tools |
 |---------|-------------|-------|
 | [Olympics-Analysis](Olympics-Analysis) | Exploratory analysis of Olympic medalists from 1896 to 2016: top countries, medalist ages, and women's representation | Python, Pandas, Plotly |
-
+| [Planet-Analysis](Planetary-Analysis) | Analysis of rover weather data to identify a mystery planet and describe its climate | Python, Pandas, Plotly |
 
 _More projects coming soon._
 
