@@ -45,7 +45,7 @@ This project uses Python to analyze Olympic medalist records from 1896 to 2016.
  
 - `M5_README.md`: project overview and questions explored
 - `M5_Olympics.ipynb`: the complete Python analysis
-- `datasets/olympics.csv`: the historical Olympic medalist dataset
+- `M5_olympics.csv`: the historical Olympic medalist dataset
  
 ---
  
