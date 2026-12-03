@@ -4,7 +4,7 @@
 
 Welcome! This repository is my data analysis portfolio. Each project uses a real dataset and follows the same process: inspect the data, clean it, explore trends, and communicate the findings with clear visualizations.
 
-I'm an Information Systems student at Georgia Southern University building my skills in data analysis for a career in business analytics.
+I'm an Information Systems student at Georgia Southern University building my skills in data analysis.
 
 This portfolio is a work in progress. I add new projects as I learn.
 
