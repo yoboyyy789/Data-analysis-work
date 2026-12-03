@@ -56,4 +56,4 @@ Every project folder contains:
 ## About Me
 
 - **GitHub:** [yoboyyy789](https://github.com/yoboyyy789)
-- **LinkedIn:** [linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/YOUR-LINKEDIN)
+- **LinkedIn:** https://www.linkedin.com/in/wb06/
